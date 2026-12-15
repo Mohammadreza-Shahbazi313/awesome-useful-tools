@@ -50,6 +50,7 @@ A curated collection of amazingly useful websites, tools, and resources for deve
 ## 📚 Learning Resources
 
 - **[freeCodeCamp](https://www.freecodecamp.org)** - Learn to code for free.
+- **[JLPT Read Kanji & Stroke Order](https://jlptread.com/kanji)** - Free no-login KanjiVG stroke-order animations, kana charts, furigana converter, and JLPT N5–N1 graded Japanese reading tools.
 - **[Roadmap.sh](https://roadmap.sh)** - Developer roadmaps, guides and other educational content.
 
 ---
