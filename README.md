@@ -40,6 +40,7 @@ A curated collection of amazingly useful websites, tools, and resources for deve
 - **[ChatGPT](https://chat.openai.com)** - Conversational AI model by OpenAI.
 - **[Midjourney](https://midjourney.com)** - AI art generator.
 - **[Hugging Face](https://huggingface.co)** - The AI community building the future.
+- **[TokenFind](https://tokenfind.cn)** - Free directory comparing AI API free tiers and prices across 330+ platforms (Chinese-language site; prices per official sites).
 
 ## ⚡ Productivity
 
@@ -51,6 +52,7 @@ A curated collection of amazingly useful websites, tools, and resources for deve
 
 - **[freeCodeCamp](https://www.freecodecamp.org)** - Learn to code for free.
 - **[Roadmap.sh](https://roadmap.sh)** - Developer roadmaps, guides and other educational content.
+- **[SkillXM](https://skillxm.cn)** - Primary-school worksheet and Chinese handwriting-practice generator for teachers and parents (Chinese-language site, freemium).
 
 ---
 
