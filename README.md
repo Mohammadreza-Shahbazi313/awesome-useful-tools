@@ -40,6 +40,7 @@ A curated collection of amazingly useful websites, tools, and resources for deve
 - **[ChatGPT](https://chat.openai.com)** - Conversational AI model by OpenAI.
 - **[Midjourney](https://midjourney.com)** - AI art generator.
 - **[Hugging Face](https://huggingface.co)** - The AI community building the future.
+- **[LobbyClip](https://www.lobbyclip.com/)** - Creates short AI duo videos from two photos of friends, couples or pets; paid one-time credits.
 
 ## ⚡ Productivity
 
